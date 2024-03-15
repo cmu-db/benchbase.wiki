@@ -9,6 +9,7 @@ Available benchmarks:
 * [SIBench](https://github.com/cmu-db/benchbase/wiki/SIBench)
 * [SmallBank](https://github.com/cmu-db/benchbase/wiki/SmallBank)
 * [TATP](https://github.com/cmu-db/benchbase/wiki/TATP)
+* [Templated](https://github.com/cmu-db/benchbase/wiki/Templated)
 * [TPC-C](https://github.com/cmu-db/benchbase/wiki/TPC-C)
 * [TPC-H](https://github.com/cmu-db/benchbase/wiki/TPC-H)
 * [Twitter](https://github.com/cmu-db/benchbase/wiki/Twitter)
